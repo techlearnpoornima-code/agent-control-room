@@ -47,6 +47,7 @@ Next.js Dashboard
 
 
 🔎 Core Features
+
 1️⃣ Step-by-Step Agent Tracing
 Capture every LLM call
 Capture every tool invocation
